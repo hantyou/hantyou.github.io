@@ -13,7 +13,7 @@ skills:
   - Occupancy grid mapping
 description: "Radar–LiDAR fusion, camera-aided priors, and occupancy-grid mapping for autonomous perception in connected vehicles."
 researchQuestion: "How can connected vehicles combine radar, communications, and complementary sensors to perceive difficult traffic scenes more reliably?"
-contribution: "SPEAR develops signal-processing methods that make connected automotive sensing more cooperative, informative, and robust."
+contribution: "Signal-processing methods for connected automotive radar that let vehicles cooperate to perceive difficult traffic scenes."
 program:
   eyebrow: "SPEAR · PhD Project"
   heading: "Multimodal sensing for automotive radar"
@@ -21,7 +21,7 @@ program:
   order: 0
   actions:
     - href: "/projects/spear"
-      label: "Explore SPEAR"
+      label: "View SPEAR"
       variant: accent-outline
     - href: "/talks/eusipco-2026-3mt"
       label: "See my EUSIPCO2026-3MT presentation"
@@ -29,7 +29,6 @@ program:
   strands:
     label: "My PhD sub-project"
     title: "Multimodal sensing for automotive radar"
-    description: "These connected research strands form my contribution within SPEAR."
 ---
 
 SPEAR studies signal processing for connected automotive radar systems. Its goal is to use vehicular connectivity and complementary sensing to improve perception in mixed traffic, where vehicles do not all have the same sensors or view of the road.
@@ -50,7 +49,7 @@ SPEAR brings together four PhD sub-projects: digital mmWave radar waveform desig
 
 My work belongs to the **multimodal sensing for automotive radar** sub-project. It investigates how radar can be complemented by situational information from sensors and vehicle systems such as cameras, LiDAR, GPS, control, and navigation units.
 
-The project develops advanced signal processing methods for next-generation automotive radar. Rather than treating each sensor as isolated, it considers how radar data can be processed across a communication backbone so connected vehicles can cooperate.
+Rather than treating each sensor as isolated, the project processes radar data across a communication backbone so connected vehicles can cooperate.
 
 The project is part of TU Delft's Signal Processing Systems research line on distributed autonomous sensing systems.
 

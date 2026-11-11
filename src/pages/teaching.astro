@@ -1,8 +1,7 @@
 ---
 import CommonLayout from "@/layouts/CommonLayout.astro"
 
-const description =
-  "Teaching activities and academic calendar for Peiyuan Zhai."
+const description = "Academic calendar and course materials."
 const calendarId = "us2popni850v4lodi950euhel7mngdp6@import.calendar.google.com"
 const calendarUrl = `https://calendar.google.com/calendar/embed?src=${encodeURIComponent(calendarId)}&ctz=Europe%2FAmsterdam`
 ---
@@ -12,10 +11,7 @@ const calendarUrl = `https://calendar.google.com/calendar/embed?src=${encodeURIC
   description={description}
   breadcrumbs={[{ label: "Teaching", icon: "file" }]}
 >
-  <p>
-    Course materials and teaching information will be added here as they become
-    available.
-  </p>
+  <p>Course materials and teaching information will be added here.</p>
   <iframe
     title="Academic calendar"
     src={calendarUrl}

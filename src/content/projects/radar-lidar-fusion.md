@@ -14,7 +14,7 @@ skills:
   - Automotive perception
 description: "Spatial sparsity-aware fusion of radar and LiDAR for automotive occupancy-grid mapping."
 researchQuestion: "How can radar and LiDAR complement one another when estimating occupied space in automotive driving scenes?"
-contribution: "Develops sparsity-aware sensor-fusion methods that combine radar and LiDAR information for more informative occupancy-grid maps."
+contribution: "Develops sparsity-aware sensor-fusion methods that combine radar and LiDAR information for more accurate occupancy-grid maps."
 relatedPublications:
   - zhai2024sparsity
   - zhai2025spatial

@@ -5,16 +5,10 @@ import Icon from "@/components/base/Icon.astro"
 import { withBase } from "@/lib/links"
 import { Content as CVContent } from "@/content/cv.md"
 
-const description =
-  "Curriculum vitae of Peiyuan Zhai, PhD researcher at Delft University of Technology."
 const pdfHref = withBase("/assets/pdf/peiyuan_zhai_cv.pdf")
 ---
 
-<CommonLayout
-  title="CV"
-  description={description}
-  breadcrumbs={[{ label: "CV", icon: "file" }]}
->
+<CommonLayout title="CV" breadcrumbs={[{ label: "CV", icon: "file" }]}>
   <prose-content>
     <CVContent />
   </prose-content>
